@@ -1,0 +1,23 @@
+{
+  "name": "e-commerce-sales-analytics",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "tailwindcss": "latest",
+    "@tailwindcss/forms": "latest",
+    "@tailwindcss/typography": "latest",
+    "@tailwindcss/aspect-ratio": "latest"
+  },
+  "devDependencies": {
+    "postcss": "latest",
+    "autoprefixer": "latest"
+  }
+}
